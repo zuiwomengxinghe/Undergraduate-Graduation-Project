@@ -1,0 +1,4 @@
+scene,paired,both_arrived,base_only,guard_only,neither,both_clean,unpaired,delta_time,delta_length,delta_distance,delta_envelope_gap,delta_tracking_rmse,change_pct,improved,jerk_pairs,clean_change_pct,clean_improved,clean_pairs,rate_rms_change_pct,rate_rms_improved,rate_rms_pairs
+perlin127,4,0,4,0,0,0,0,,,,,,,0,0,,0,0,,0,0
+perlin305,4,3,1,0,0,2,0,8.13190758633,8.24604501273,0.0241658796104,0.046905781255,-0.0531950699132,26.2943337144,3,3,17.7125197964,2,2,44.7985478416,3,3
+overall,8,3,5,0,0,2,0,8.13190758633,8.24604501273,0.0241658796104,0.046905781255,-0.0531950699132,26.2943337144,3,3,17.7125197964,2,2,44.7985478416,3,3

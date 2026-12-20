@@ -1,0 +1,82 @@
+{
+  "upstream": "bfda51284c8c1b476043255a8145ef925a3778a5",
+  "launch": "roslaunch ego_planner run_in_sim.launch",
+  "mockamap": {
+    "seed": 127,
+    "type": 1,
+    "x_length": 40.0,
+    "y_length": 40.0,
+    "z_length": 3.0,
+    "resolution": 0.1,
+    "fill": 0.12,
+    "complexity": 0.05,
+    "fractal": 1,
+    "attenuation": 0.1
+  },
+  "cloud": {
+    "frame": "world",
+    "points": 575999,
+    "resolution_m": 0.1,
+    "xyz_f32le_sha256": "e5b76227f853f698649d17b9dcf7890a75a705c38f9921e3226182038c3aeeb6",
+    "encoding": "C-order occupancy in xyz, unpackbits, (argwhere(grid)+origin_dm)/10 m"
+  },
+  "goal_m": [
+    0.0,
+    -2.0,
+    1.0
+  ],
+  "goal_frame": "world",
+  "goal_stamp_ns": 1797739420937392234,
+  "waypoint_t_ns": 1398942,
+  "waypoint_m": [
+    0.0,
+    -2.0,
+    1.0
+  ],
+  "local_clouds_nonempty_with_warmup": 188,
+  "emergency_stop_warnings_ns": [],
+  "time_origin": "goal_stamp_ns (t_ns is relative to the single goal)",
+  "arrival_rule": "odom distance < 0.20 m and speed < 0.15 m/s for >= 0.50 s",
+  "shutdown_boost_lock_error": true,
+  "shutdown_pcl_render_node_return_code": -6,
+  "stock_files_sha256": {
+    "launch/run_in_sim.launch": "58c98d83ad61e0d3fcd2e02e84a66d2b1615da1f561d1a96924c0575dac44a44",
+    "launch/simulator.xml": "5533159987dac86b7c21cf97eaadbf44cff39c1f7b0c1401d6db92dbb1f9ef1c",
+    "launch/advanced_param.xml": "065620b22c458e76962e1ca21af8de99d763f2a0fe352b0b098c10edc455ff8d",
+    "src/planner_manager.cpp": "9bde15c7332e790cb5e462748ed27dc03cb4c83547b072a9ea4588e6cea17673",
+    "src/ego_replan_fsm.cpp": "5974839d0e205bf200721ad47f2eda23a3d770545a36b7adacf32070577a8be5",
+    "CMakeLists.txt": "1bd087139a31f4e78487ab38012c4780cf0f1fad2a685200a19abc9234f17cc3"
+  },
+  "files_sha256": {
+    "map.npz": "1b5e7501c34b2e61e81b95e8054fb07e38187ddacc91c2c38f5abe69af977c19",
+    "odom.csv.gz": "455f954f421cc033249a85bd5e9bab321fb1434edcb4b90f784d363290c25cc1",
+    "cmd.csv.gz": "8bc5975ce6f65180cb862c9bb26fff67720b12d29683b798f6b5ab39054f09d5",
+    "splines.json.gz": "91fe3a7757201ab10acd650834e42f24b9f0ede055789eda0418ca71ab19b158"
+  },
+  "flight": {
+    "arrived": true,
+    "elapsed_s": 13.415125266,
+    "held_s": 0.50000772,
+    "odom_samples": 2684,
+    "command_samples": 1341,
+    "published_splines": 13,
+    "max_position_command_reconstruction_error_m": 7.106348869691565e-15,
+    "replacements": 12,
+    "start_m": [
+      -18.0,
+      0.0,
+      0.0
+    ],
+    "final_m": [
+      -0.0074360286960784274,
+      -1.9966138656891153,
+      0.9972990030642961
+    ],
+    "final_error_m": 0.008605568707931782,
+    "final_speed_mps": 0.027275329013971505,
+    "peak_speed_mps": 2.272812095606222,
+    "path_length_m": 19.42498852482609,
+    "min_odom_to_cloud_m": 0.26241429414921164,
+    "min_straight_2001_samples_to_cloud_m": 0.0
+  }
+}

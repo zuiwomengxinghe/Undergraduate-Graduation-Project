@@ -1,0 +1,17 @@
+run,arrived,wait_before_shutdown,sigint_after_last_odom_s,saved_before_sigint,lock_error_after_sigint,pcl_exit,other_exit_codes,other_nonzero
+perlin127_01_base,1,1,0.827189,1,0,0,8,0
+perlin127_01_guard,1,0,0.821611,1,0,0,8,0
+perlin127_02_base,1,1,0.779659,1,0,0,8,0
+perlin127_02_guard,1,0,0.765611,1,0,0,8,0
+perlin127_03_base,0,0,0.992716,1,0,0,8,0
+perlin127_03_guard,1,0,0.779291,1,0,0,8,0
+perlin127_04_base,1,1,0.816754,1,0,0,8,0
+perlin127_04_guard,1,0,0.801983,1,0,0,8,0
+perlin305_01_base,1,1,0.860937,1,0,0,8,0
+perlin305_01_guard,1,0,0.828732,1,0,0,8,0
+perlin305_02_base,1,1,0.828664,1,0,0,8,0
+perlin305_02_guard,1,0,0.791792,1,0,0,8,0
+perlin305_03_base,1,1,0.821375,1,0,0,8,0
+perlin305_03_guard,1,0,0.853053,1,0,0,8,0
+perlin305_04_base,1,1,0.780594,1,0,0,8,0
+perlin305_04_guard,1,0,0.772956,1,0,0,8,0

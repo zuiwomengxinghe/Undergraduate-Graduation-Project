@@ -1,0 +1,23 @@
+# User-supplied Word sources, lock files and research notes
+/*.doc
+/~$*
+**/~$*
+*.bak
+*.tmp
+*.log
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+build/
+devel/
+install/
+.catkin_workspace
+*.bag
+*.bag.active
+/runs/
+/scratch/

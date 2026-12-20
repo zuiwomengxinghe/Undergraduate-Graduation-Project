@@ -1,0 +1,1755 @@
+{
+  "scene": "perlin305",
+  "mode": "guard",
+  "capture": false,
+  "arrived": false,
+  "elapsed": 58.011546984000006,
+  "timeout": 58.0,
+  "start_ns": 1797750098484951734,
+  "inputs": {
+    "start": [
+      16.6,
+      2.1,
+      1.0
+    ],
+    "goal": [
+      -18.9,
+      0.1,
+      1.0
+    ],
+    "map": "perlin305",
+    "size": [
+      40.0,
+      40.0,
+      3.0
+    ],
+    "points": 575999,
+    "generator": "mockamap",
+    "parameters": {
+      "seed": 305,
+      "update_freq": 0.5,
+      "resolution": 0.1,
+      "x_length": 40,
+      "y_length": 40,
+      "z_length": 3,
+      "type": 1,
+      "complexity": 0.045,
+      "fill": 0.12,
+      "fractal": 1,
+      "attenuation": 0.1
+    },
+    "xyz_f32le_sha256": "c427eb13b87192774272602cb0bd38cd9647bcaf2fea7c30961d6bd6746ee1ee",
+    "straight_m": 35.556293395122054,
+    "straight_samples": 3601,
+    "occupied_samples": 142,
+    "occupied_runs": 4
+  },
+  "splines": [
+    {
+      "traj_id": 1,
+      "order": 3,
+      "knots": [
+        -0.7315703729611056,
+        -0.48771358197407044,
+        -0.24385679098703522,
+        0.0,
+        0.24385679098703522,
+        0.48771358197407044,
+        0.7315703729611056,
+        0.9754271639481409,
+        1.2192839549351762,
+        1.4631407459222114,
+        1.7069975369092467,
+        1.950854327896282,
+        2.1947111188833173,
+        2.4385679098703523,
+        2.6824247008573874,
+        2.9262814918444224,
+        3.1701382828314575,
+        3.4139950738184925,
+        3.6578518648055276,
+        3.9017086557925627,
+        4.145565446779598
+      ],
+      "controls": [
+        [
+          16.6,
+          2.1,
+          1.0041109904217582
+        ],
+        [
+          16.6,
+          2.1,
+          1.0024770657514384
+        ],
+        [
+          16.6,
+          2.1,
+          1.0008431410811185
+        ],
+        [
+          16.61759642865625,
+          1.9969965499857114,
+          1.003669846560136
+        ],
+        [
+          16.647349325535416,
+          1.7619514479449643,
+          1.010698687142204
+        ],
+        [
+          16.668840303240458,
+          1.414334269705171,
+          1.0197465957706389
+        ],
+        [
+          16.653974352427532,
+          1.000044121149132,
+          1.0285187587957259
+        ],
+        [
+          16.574274682471092,
+          0.5735408968565986,
+          1.0354592266558762
+        ],
+        [
+          16.408953764618506,
+          0.1847481143746914,
+          1.0399435002474815
+        ],
+        [
+          16.154989410931996,
+          -0.1296786428262314,
+          1.0421060520459302
+        ],
+        [
+          15.833316712934339,
+          -0.3514991910894064,
+          1.0425324467878985
+        ],
+        [
+          15.487345431230663,
+          -0.4819453079934502,
+          1.0419622314556682
+        ],
+        [
+          15.174812976177972,
+          -0.5395781604477582,
+          1.0410707445616114
+        ],
+        [
+          14.951748782077159,
+          -0.5527606026355472,
+          1.0403404367805396
+        ],
+        [
+          14.85,
+          -0.5500000000000007,
+          1.04
+        ],
+        [
+          14.85,
+          -0.5500000000000007,
+          1.04
+        ],
+        [
+          14.85,
+          -0.5500000000000007,
+          1.04
+        ]
+      ],
+      "t": 0.052496236
+    },
+    {
+      "traj_id": 2,
+      "order": 3,
+      "knots": [
+        -0.7200333386165593,
+        -0.48002222574437287,
+        -0.24001111287218643,
+        0.0,
+        0.24001111287218643,
+        0.48002222574437287,
+        0.7200333386165593,
+        0.9600444514887457,
+        1.200055564360932,
+        1.4400666772331185,
+        1.680077790105305,
+        1.9200889029774915,
+        2.160100015849678,
+        2.400111128721864,
+        2.6401222415940504,
+        2.8801333544662366,
+        3.120144467338423,
+        3.360155580210609,
+        3.6001666930827954,
+        3.8401778059549816,
+        4.080188918827168,
+        4.320200031699354,
+        4.56021114457154
+      ],
+      "controls": [
+        [
+          16.600472194100302,
+          2.0972359379077554,
+          1.0028768323884723
+        ],
+        [
+          16.59926572357109,
+          2.104298202034018,
+          1.0009628392331258
+        ],
+        [
+          16.611914460925693,
+          2.0302568376582997,
+          1.002561090478005
+        ],
+        [
+          16.606683796081374,
+          1.9918130505748792,
+          0.9804556294262838
+        ],
+        [
+          16.55680438606292,
+          2.082301017707909,
+          0.9246380175559041
+        ],
+        [
+          16.451612965860225,
+          2.304271956181024,
+          0.8454582181890552
+        ],
+        [
+          16.29012356522425,
+          2.605674458557115,
+          0.7627415122576443
+        ],
+        [
+          16.07461356037354,
+          2.9160136070076312,
+          0.6949194419209553
+        ],
+        [
+          15.804224425493166,
+          3.182488525425546,
+          0.6481749060353895
+        ],
+        [
+          15.483220257067604,
+          3.374011857240384,
+          0.6227840721008764
+        ],
+        [
+          15.121759725488374,
+          3.4852937746894153,
+          0.6143154404772937
+        ],
+        [
+          14.729940016378077,
+          3.533019536741686,
+          0.615768956620848
+        ],
+        [
+          14.337278332646983,
+          3.5363405068253964,
+          0.6218952350098745
+        ],
+        [
+          13.982433411699322,
+          3.514620827408693,
+          0.6290321300606673
+        ],
+        [
+          13.702856564744055,
+          3.4852188012652214,
+          0.6349340255840116
+        ],
+        [
+          13.52427983539694,
+          3.461343538664485,
+          0.6385858929263366
+        ],
+        [
+          13.45,
+          3.4499999999999993,
+          0.64
+        ],
+        [
+          13.45,
+          3.4499999999999993,
+          0.64
+        ],
+        [
+          13.45,
+          3.4499999999999993,
+          0.64
+        ]
+      ],
+      "t": 0.252883907
+    },
+    {
+      "traj_id": 3,
+      "order": 3,
+      "knots": [
+        -0.8567700752821849,
+        -0.5711800501881232,
+        -0.2855900250940616,
+        0.0,
+        0.2855900250940616,
+        0.5711800501881232,
+        0.8567700752821849,
+        1.1423601003762465,
+        1.427950125470308,
+        1.7135401505643695,
+        1.999130175658431,
+        2.2847202007524925,
+        2.570310225846554,
+        2.8559002509406155
+      ],
+      "controls": [
+        [
+          16.61239301098694,
+          2.0341731517764114,
+          1.0056086634226604
+        ],
+        [
+          16.60779735689373,
+          1.985117360618386,
+          0.979628612944957
+        ],
+        [
+          16.538864838002592,
+          2.1188801419449845,
+          0.907003679936721
+        ],
+        [
+          16.490721773739732,
+          2.461204429060325,
+          0.8835588179832671
+        ],
+        [
+          16.484105472861255,
+          2.9489105234526267,
+          0.9046701641527909
+        ],
+        [
+          16.506166601607156,
+          3.4597515143643682,
+          0.9323854759949003
+        ],
+        [
+          16.534055959170296,
+          3.8578938644741494,
+          0.9427703137217793
+        ],
+        [
+          16.55,
+          4.049999999999999,
+          0.9400000000000001
+        ],
+        [
+          16.55,
+          4.049999999999999,
+          0.9400000000000001
+        ],
+        [
+          16.55,
+          4.049999999999999,
+          0.9400000000000001
+        ]
+      ],
+      "t": 0.752961463
+    }
+  ],
+  "events": [
+    [
+      0.052450289000000004,
+      "[smooth] status=accepted alpha=0.0539212 band=0.00 before=55.8833123 after=54.2385605 us=42.110 pad=0.030"
+    ],
+    [
+      0.052493932,
+      "[route] id=1 src=bend calls=1 frames=35 seen=9802 us=1732.334"
+    ],
+    [
+      0.252850734,
+      "[smooth] status=accepted alpha=1 band=0.00 before=63.631627 after=63.0779033 us=28.294 pad=0.030"
+    ],
+    [
+      0.25288140200000003,
+      "[route] id=2 src=bend calls=1 frames=38 seen=10364 us=2161.608"
+    ],
+    [
+      0.7529276690000001,
+      "[smooth] status=unchanged alpha=0 band=0.00 before=54.9026084 after=54.9026084 us=4.739 pad=0.030"
+    ],
+    [
+      0.7529589480000001,
+      "[route] id=3 src=ego calls=3 frames=44 seen=12197 us=2235.348"
+    ],
+    [
+      0.854327956,
+      "[route-wait] calls=5 danger=1 speed=0.4669 us=3593.662"
+    ],
+    [
+      0.9042620280000001,
+      "[route-wait] calls=5 danger=1 speed=0.5735 us=3492.491"
+    ],
+    [
+      0.9536593520000001,
+      "[route-wait] calls=5 danger=1 speed=0.6809 us=2907.592"
+    ],
+    [
+      1.0046831010000001,
+      "[route-wait] calls=5 danger=1 speed=0.7901 us=3937.394"
+    ],
+    [
+      1.053539798,
+      "[route-wait] calls=5 danger=1 speed=0.9021 us=2815.457"
+    ],
+    [
+      1.103688857,
+      "[route-wait] calls=5 danger=1 speed=1.0134 us=2934.032"
+    ],
+    [
+      1.1523554470000001,
+      "Failed to generate direction. It doesn't matter."
+    ],
+    [
+      1.1533154270000001,
+      "[route-wait] calls=5 danger=1 speed=1.1210 us=2596.723"
+    ],
+    [
+      1.204347668,
+      "[route-wait] calls=5 danger=1 speed=1.2242 us=3626.154"
+    ],
+    [
+      1.254951018,
+      "[route-wait] calls=5 danger=1 speed=1.3224 us=4156.790"
+    ],
+    [
+      1.303884692,
+      "[route-wait] calls=4 danger=1 speed=1.4150 us=3100.198"
+    ],
+    [
+      1.352456582,
+      "First 3 control points in obstacles! return false, t=0.133113"
+    ],
+    [
+      1.352776288,
+      "First 3 control points in obstacles! return false, t=0.146049"
+    ],
+    [
+      1.353003028,
+      "First 3 control points in obstacles! return false, t=0.156976"
+    ],
+    [
+      1.3533590530000001,
+      "[route-wait] calls=5 danger=1 speed=1.5010 us=2641.047"
+    ],
+    [
+      1.402152231,
+      "Ran out of pool, index=17 -1 27"
+    ],
+    [
+      1.402180224,
+      "Unable to handle the initial or end point, force return!"
+    ],
+    [
+      1.402187207,
+      "a star error, force return!"
+    ],
+    [
+      1.402492325,
+      "First 3 control points in obstacles! return false, t=0.068881"
+    ],
+    [
+      1.403108784,
+      "First 3 control points in obstacles! return false, t=0.074246"
+    ],
+    [
+      1.403386881,
+      "First 3 control points in obstacles! return false, t=0.078712"
+    ],
+    [
+      1.403540022,
+      "First 3 control points in obstacles! return false, t=0.098796"
+    ],
+    [
+      1.403735733,
+      "First 3 control points in obstacles! return false, t=0.088287"
+    ],
+    [
+      1.403811106,
+      "[route-wait] calls=5 danger=1 speed=1.5757 us=3078.155"
+    ],
+    [
+      1.4516510070000002,
+      "Ran out of pool, index=17 -1 25"
+    ],
+    [
+      1.4516828370000001,
+      "Unable to handle the initial or end point, force return!"
+    ],
+    [
+      1.451688568,
+      "a star error, force return!"
+    ],
+    [
+      1.4518608350000002,
+      "Failed to generate direction. It doesn't matter."
+    ],
+    [
+      1.4519002890000001,
+      "Failed to generate direction. It doesn't matter."
+    ],
+    [
+      1.45191613,
+      "Failed to generate direction. It doesn't matter."
+    ],
+    [
+      1.4519294950000001,
+      "Failed to generate direction. It doesn't matter."
+    ],
+    [
+      1.4519416980000002,
+      "Failed to generate direction. It doesn't matter."
+    ],
+    [
+      1.4521615950000002,
+      "First 3 control points in obstacles! return false, t=0.067396"
+    ],
+    [
+      1.452512169,
+      "Solver error. Return = -1008, A rounding error occurred; alternatively, no line-search step satisfies the sufficient decrease and curvature conditions.. Skip this planning."
+    ],
+    [
+      1.4528794260000002,
+      "First 3 control points in obstacles! return false, t=0.076315"
+    ],
+    [
+      1.4531446680000002,
+      "First 3 control points in obstacles! return false, t=0.093849"
+    ],
+    [
+      1.4534017460000002,
+      "First 3 control points in obstacles! return false, t=0.092592"
+    ],
+    [
+      1.4535046010000001,
+      "[route-wait] calls=5 danger=1 speed=1.6380 us=2775.331"
+    ],
+    [
+      1.5007295280000001,
+      "[route-wait] calls=0 danger=1 speed=1.6875 us=0.822"
+    ],
+    [
+      1.5507348730000001,
+      "[route-wait] calls=0 danger=1 speed=1.7241 us=0.811"
+    ],
+    [
+      1.6007513400000002,
+      "[route-wait] calls=0 danger=1 speed=1.7477 us=1.142"
+    ],
+    [
+      1.650730797,
+      "[route-wait] calls=0 danger=1 speed=1.7576 us=0.942"
+    ],
+    [
+      1.700751503,
+      "[route-wait] calls=0 danger=1 speed=1.7530 us=2.044"
+    ],
+    [
+      1.7508035400000002,
+      "[route-wait] calls=0 danger=1 speed=1.7337 us=2.164"
+    ],
+    [
+      1.800732612,
+      "[route-wait] calls=0 danger=1 speed=1.6997 us=0.911"
+    ],
+    [
+      1.8507474430000002,
+      "[route-wait] calls=0 danger=1 speed=1.6510 us=0.851"
+    ],
+    [
+      1.9007316300000001,
+      "[route-wait] calls=0 danger=1 speed=1.5877 us=1.192"
+    ],
+    [
+      1.9507406330000001,
+      "[route-wait] calls=0 danger=1 speed=1.5124 us=1.212"
+    ],
+    [
+      2.000752292,
+      "[route-wait] calls=0 danger=1 speed=1.4272 us=1.833"
+    ],
+    [
+      2.0507377300000003,
+      "[route-wait] calls=0 danger=1 speed=1.3318 us=1.403"
+    ],
+    [
+      2.100735332,
+      "[route-wait] calls=0 danger=1 speed=1.2264 us=1.022"
+    ],
+    [
+      2.150732354,
+      "[route-wait] calls=0 danger=1 speed=1.1109 us=1.143"
+    ],
+    [
+      2.200728852,
+      "[route-wait] calls=0 danger=1 speed=0.9863 us=1.021"
+    ],
+    [
+      2.2507822710000003,
+      "[route-wait] calls=0 danger=1 speed=0.8610 us=1.663"
+    ],
+    [
+      2.300730199,
+      "[route-wait] calls=0 danger=1 speed=0.7373 us=1.042"
+    ],
+    [
+      2.350736596,
+      "[route-wait] calls=0 danger=1 speed=0.6151 us=1.032"
+    ],
+    [
+      2.400731499,
+      "[route-wait] calls=0 danger=1 speed=0.4943 us=0.881"
+    ],
+    [
+      2.4507616860000003,
+      "[route-wait] calls=0 danger=1 speed=0.3749 us=1.543"
+    ],
+    [
+      2.500755052,
+      "[route-wait] calls=0 danger=1 speed=0.2615 us=1.864"
+    ],
+    [
+      2.5507609170000003,
+      "[route-wait] calls=0 danger=1 speed=0.1678 us=0.962"
+    ],
+    [
+      2.60076461,
+      "[route-wait] calls=0 danger=1 speed=0.0948 us=0.782"
+    ],
+    [
+      2.650753025,
+      "[route-wait] calls=0 danger=1 speed=0.0425 us=0.821"
+    ],
+    [
+      2.700741589,
+      "[route-wait] calls=0 danger=1 speed=0.0109 us=1.122"
+    ],
+    [
+      2.900759297,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.877"
+    ],
+    [
+      3.1007566480000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.918"
+    ],
+    [
+      3.3007488570000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.057"
+    ],
+    [
+      3.5008184740000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.623"
+    ],
+    [
+      3.7007883240000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.821"
+    ],
+    [
+      3.9007500640000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.797"
+    ],
+    [
+      4.1007612600000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.517"
+    ],
+    [
+      4.300794249,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.954"
+    ],
+    [
+      4.500819913,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.403"
+    ],
+    [
+      4.7007931780000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.459"
+    ],
+    [
+      4.900805526,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.304"
+    ],
+    [
+      5.100778056,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.067"
+    ],
+    [
+      5.300769327,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.779"
+    ],
+    [
+      5.5007633600000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.198"
+    ],
+    [
+      5.700780516,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.480"
+    ],
+    [
+      5.900789568,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.162"
+    ],
+    [
+      6.100782291000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=22.313"
+    ],
+    [
+      6.300770935,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.548"
+    ],
+    [
+      6.5007531730000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.828"
+    ],
+    [
+      6.7007510240000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.877"
+    ],
+    [
+      6.900784292,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.298"
+    ],
+    [
+      7.100763855,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.138"
+    ],
+    [
+      7.3007531420000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.519"
+    ],
+    [
+      7.500754041,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.128"
+    ],
+    [
+      7.700772569000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.599"
+    ],
+    [
+      7.900750502,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.128"
+    ],
+    [
+      8.100793468,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.777"
+    ],
+    [
+      8.300756453,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.897"
+    ],
+    [
+      8.500803289,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.801"
+    ],
+    [
+      8.700761465000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.647"
+    ],
+    [
+      8.900753376,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.799"
+    ],
+    [
+      9.100830941,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.502"
+    ],
+    [
+      9.300789208000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.460"
+    ],
+    [
+      9.500789094,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.468"
+    ],
+    [
+      9.700764772000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.228"
+    ],
+    [
+      9.900771363,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.448"
+    ],
+    [
+      10.100758474000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.419"
+    ],
+    [
+      10.300749228,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.629"
+    ],
+    [
+      10.5007522,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.858"
+    ],
+    [
+      10.700774072000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.771"
+    ],
+    [
+      10.90082226,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.362"
+    ],
+    [
+      11.100759387,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.767"
+    ],
+    [
+      11.300761497,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.388"
+    ],
+    [
+      11.500763978,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.220"
+    ],
+    [
+      11.700771328,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.137"
+    ],
+    [
+      11.900763098,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.817"
+    ],
+    [
+      12.100772653,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.038"
+    ],
+    [
+      12.300752365000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.018"
+    ],
+    [
+      12.50078348,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=12.494"
+    ],
+    [
+      12.700779875,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=16.101"
+    ],
+    [
+      12.90076846,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.521"
+    ],
+    [
+      13.100781338,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.561"
+    ],
+    [
+      13.300795743,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.168"
+    ],
+    [
+      13.500777831,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.138"
+    ],
+    [
+      13.700775738,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.521"
+    ],
+    [
+      13.900762053000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.518"
+    ],
+    [
+      14.100760972000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.531"
+    ],
+    [
+      14.300771257000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.408"
+    ],
+    [
+      14.500828272000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.432"
+    ],
+    [
+      14.700800045000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.543"
+    ],
+    [
+      14.900759121,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.288"
+    ],
+    [
+      15.100752617000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.238"
+    ],
+    [
+      15.300753680000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.559"
+    ],
+    [
+      15.500782075000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.047"
+    ],
+    [
+      15.700759318000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.517"
+    ],
+    [
+      15.900787923000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.759"
+    ],
+    [
+      16.100758819,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.178"
+    ],
+    [
+      16.300775916000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.609"
+    ],
+    [
+      16.500758204,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.968"
+    ],
+    [
+      16.700755817,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.158"
+    ],
+    [
+      16.900771424000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.530"
+    ],
+    [
+      17.100814359,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.081"
+    ],
+    [
+      17.30076931,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.959"
+    ],
+    [
+      17.500767755000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.128"
+    ],
+    [
+      17.700760123000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.849"
+    ],
+    [
+      17.900765145,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.639"
+    ],
+    [
+      18.100779965,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.749"
+    ],
+    [
+      18.300771591,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.999"
+    ],
+    [
+      18.500806951,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.452"
+    ],
+    [
+      18.70075774,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.110"
+    ],
+    [
+      18.900794321000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.572"
+    ],
+    [
+      19.100760360000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.130"
+    ],
+    [
+      19.300753509,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.118"
+    ],
+    [
+      19.500774681000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.900"
+    ],
+    [
+      19.700790423,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.958"
+    ],
+    [
+      19.900823158,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.154"
+    ],
+    [
+      20.100802642,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.398"
+    ],
+    [
+      20.300776545,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.160"
+    ],
+    [
+      20.500774884000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.319"
+    ],
+    [
+      20.700804652000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.753"
+    ],
+    [
+      20.900807701,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.360"
+    ],
+    [
+      21.10076922,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.609"
+    ],
+    [
+      21.300769193,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.970"
+    ],
+    [
+      21.500764857,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.599"
+    ],
+    [
+      21.700780389000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.110"
+    ],
+    [
+      21.900774538,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.179"
+    ],
+    [
+      22.100845838,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.810"
+    ],
+    [
+      22.300755950000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.398"
+    ],
+    [
+      22.500769087000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.579"
+    ],
+    [
+      22.700797744000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.031"
+    ],
+    [
+      22.900762369000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.710"
+    ],
+    [
+      23.100766890000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.847"
+    ],
+    [
+      23.300754188000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.779"
+    ],
+    [
+      23.500798895000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.068"
+    ],
+    [
+      23.700772959000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.177"
+    ],
+    [
+      23.900755646,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.389"
+    ],
+    [
+      24.100767413,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.158"
+    ],
+    [
+      24.300748753,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.208"
+    ],
+    [
+      24.500769611000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.737"
+    ],
+    [
+      24.700776505,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.787"
+    ],
+    [
+      24.900760694000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.859"
+    ],
+    [
+      25.100767034,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.440"
+    ],
+    [
+      25.300781745000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.480"
+    ],
+    [
+      25.500794923,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.348"
+    ],
+    [
+      25.700814042,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.274"
+    ],
+    [
+      25.900802613000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.129"
+    ],
+    [
+      26.100777032,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.688"
+    ],
+    [
+      26.30079281,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.655"
+    ],
+    [
+      26.500771442,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.120"
+    ],
+    [
+      26.700763681,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.860"
+    ],
+    [
+      26.900815783000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.184"
+    ],
+    [
+      27.100771711,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.689"
+    ],
+    [
+      27.300767606,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.913"
+    ],
+    [
+      27.500778951,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.268"
+    ],
+    [
+      27.700757040000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.749"
+    ],
+    [
+      27.900758537,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.799"
+    ],
+    [
+      28.100762538,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.448"
+    ],
+    [
+      28.300819108000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.592"
+    ],
+    [
+      28.500780888,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.879"
+    ],
+    [
+      28.700767003000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.463"
+    ],
+    [
+      28.900764893,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.358"
+    ],
+    [
+      29.100784042,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.729"
+    ],
+    [
+      29.300751714,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.777"
+    ],
+    [
+      29.500844422,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.661"
+    ],
+    [
+      29.700758372000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.078"
+    ],
+    [
+      29.900767071,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.498"
+    ],
+    [
+      30.100765391000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.328"
+    ],
+    [
+      30.300763340000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.909"
+    ],
+    [
+      30.50075405,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.727"
+    ],
+    [
+      30.700754427000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.418"
+    ],
+    [
+      30.900765132000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.759"
+    ],
+    [
+      31.100782102000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.330"
+    ],
+    [
+      31.300752604000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.657"
+    ],
+    [
+      31.500758788000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.838"
+    ],
+    [
+      31.700760595000002,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.168"
+    ],
+    [
+      31.900814159000003,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.069"
+    ],
+    [
+      32.100753016,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.098"
+    ],
+    [
+      32.300748194,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.388"
+    ],
+    [
+      32.500757045,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.138"
+    ],
+    [
+      32.700755692,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.799"
+    ],
+    [
+      32.900753952,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.040"
+    ],
+    [
+      33.100757785,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.568"
+    ],
+    [
+      33.300760084000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.679"
+    ],
+    [
+      33.500771701000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=21.650"
+    ],
+    [
+      33.700758749,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.568"
+    ],
+    [
+      33.900755199,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.368"
+    ],
+    [
+      34.100762136,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.609"
+    ],
+    [
+      34.300795294000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.557"
+    ],
+    [
+      34.500758158000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.857"
+    ],
+    [
+      34.700774829000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.559"
+    ],
+    [
+      34.90075989,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.127"
+    ],
+    [
+      35.100805582,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=8.255"
+    ],
+    [
+      35.300756401,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.027"
+    ],
+    [
+      35.500842916,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.128"
+    ],
+    [
+      35.700750580000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.138"
+    ],
+    [
+      35.900762248,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.101"
+    ],
+    [
+      36.100779244,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.138"
+    ],
+    [
+      36.300762706,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.530"
+    ],
+    [
+      36.500778366000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.888"
+    ],
+    [
+      36.700759089,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.907"
+    ],
+    [
+      36.90076246,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.559"
+    ],
+    [
+      37.100772172,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.057"
+    ],
+    [
+      37.300778107,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.978"
+    ],
+    [
+      37.500761071,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.767"
+    ],
+    [
+      37.700750435,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.118"
+    ],
+    [
+      37.900767527,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.170"
+    ],
+    [
+      38.100812872000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.574"
+    ],
+    [
+      38.300767040000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.069"
+    ],
+    [
+      38.500758819000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.667"
+    ],
+    [
+      38.700787207000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.821"
+    ],
+    [
+      38.90075472,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.579"
+    ],
+    [
+      39.100753312,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.998"
+    ],
+    [
+      39.300787071,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=7.524"
+    ],
+    [
+      39.500755683,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.047"
+    ],
+    [
+      39.700817913,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.100"
+    ],
+    [
+      39.900750620000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.869"
+    ],
+    [
+      40.100791407,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.560"
+    ],
+    [
+      40.300756495,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.418"
+    ],
+    [
+      40.500759822,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.288"
+    ],
+    [
+      40.700773408,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.358"
+    ],
+    [
+      40.900753763000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.549"
+    ],
+    [
+      41.100754696,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.619"
+    ],
+    [
+      41.300753334,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.967"
+    ],
+    [
+      41.500757784,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.158"
+    ],
+    [
+      41.700756933,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.379"
+    ],
+    [
+      41.900788884,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.459"
+    ],
+    [
+      42.100766503,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.717"
+    ],
+    [
+      42.300752237000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.148"
+    ],
+    [
+      42.500794759,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.398"
+    ],
+    [
+      42.700763411000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.458"
+    ],
+    [
+      42.900764394,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.000"
+    ],
+    [
+      43.10076162,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.328"
+    ],
+    [
+      43.30076218,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.757"
+    ],
+    [
+      43.500770198000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.168"
+    ],
+    [
+      43.700764609000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.569"
+    ],
+    [
+      43.900752798,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.928"
+    ],
+    [
+      44.10075847,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.018"
+    ],
+    [
+      44.300754603,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.581"
+    ],
+    [
+      44.500753592,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.319"
+    ],
+    [
+      44.700755006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.609"
+    ],
+    [
+      44.900749507,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.899"
+    ],
+    [
+      45.100773053000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.248"
+    ],
+    [
+      45.300756232000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.178"
+    ],
+    [
+      45.500773756,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.589"
+    ],
+    [
+      45.700747287000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.598"
+    ],
+    [
+      45.900798736000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.402"
+    ],
+    [
+      46.100765204000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.578"
+    ],
+    [
+      46.300754815000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.328"
+    ],
+    [
+      46.500847302000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=8.096"
+    ],
+    [
+      46.700758163,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.498"
+    ],
+    [
+      46.900749829000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.408"
+    ],
+    [
+      47.100755481,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.909"
+    ],
+    [
+      47.300780729,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.609"
+    ],
+    [
+      47.500762526,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.208"
+    ],
+    [
+      47.700745144,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.248"
+    ],
+    [
+      47.900768224000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.759"
+    ],
+    [
+      48.100776666,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.957"
+    ],
+    [
+      48.300762838000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.920"
+    ],
+    [
+      48.500769590000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.739"
+    ],
+    [
+      48.700765080000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.669"
+    ],
+    [
+      48.90076950300001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.047"
+    ],
+    [
+      49.100766947000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.218"
+    ],
+    [
+      49.3007557,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.088"
+    ],
+    [
+      49.500765378000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.799"
+    ],
+    [
+      49.700765798000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.358"
+    ],
+    [
+      49.900749386,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.789"
+    ],
+    [
+      50.100762561,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.409"
+    ],
+    [
+      50.300784812,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.747"
+    ],
+    [
+      50.500761046,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.017"
+    ],
+    [
+      50.700749083000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.449"
+    ],
+    [
+      50.90079307600001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.623"
+    ],
+    [
+      51.10075444100001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.348"
+    ],
+    [
+      51.300779498000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.727"
+    ],
+    [
+      51.500761564,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.408"
+    ],
+    [
+      51.700751134,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.989"
+    ],
+    [
+      51.900794745000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.452"
+    ],
+    [
+      52.100767421,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.639"
+    ],
+    [
+      52.30075303500001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.529"
+    ],
+    [
+      52.500754697000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.348"
+    ],
+    [
+      52.700802868000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.339"
+    ],
+    [
+      52.900777459000004,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.610"
+    ],
+    [
+      53.10076273000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.647"
+    ],
+    [
+      53.300747987,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.378"
+    ],
+    [
+      53.500755475000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.218"
+    ],
+    [
+      53.700777967,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.771"
+    ],
+    [
+      53.900757413,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.158"
+    ],
+    [
+      54.100749282,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.028"
+    ],
+    [
+      54.300760071000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.659"
+    ],
+    [
+      54.500761754,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.867"
+    ],
+    [
+      54.700747386,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.048"
+    ],
+    [
+      54.900753567,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.268"
+    ],
+    [
+      55.10074985000001,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.098"
+    ],
+    [
+      55.300752684,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.851"
+    ],
+    [
+      55.500790846,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.872"
+    ],
+    [
+      55.700792989,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.342"
+    ],
+    [
+      55.900766629,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.630"
+    ],
+    [
+      56.100759024000006,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.078"
+    ],
+    [
+      56.300757228,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=5.361"
+    ],
+    [
+      56.500838339000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=6.482"
+    ],
+    [
+      56.700749401,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.719"
+    ],
+    [
+      56.900756566000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.608"
+    ],
+    [
+      57.100751227,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=3.707"
+    ],
+    [
+      57.300753393,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.578"
+    ],
+    [
+      57.500763073,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.489"
+    ],
+    [
+      57.700764927,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.729"
+    ],
+    [
+      57.900753728000005,
+      "[route-wait] calls=0 danger=0 speed=0.0000 us=4.729"
+    ]
+  ],
+  "nonempty_clouds_including_warmup": 732,
+  "map_from_sim_yaw_deg": 180,
+  "map_inflation_m": 0.322,
+  "guidance": "local-cloud-envelope",
+  "envelope_m": [
+    0.442,
+    0.18
+  ],
+  "protected_padding_m": 0.03
+}

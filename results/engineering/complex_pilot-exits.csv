@@ -1,0 +1,9 @@
+run,arrived,wait_before_shutdown,sigint_after_last_odom_s,saved_before_sigint,lock_error_after_sigint,pcl_exit,other_exit_codes,other_nonzero
+forest200_01_base,1,1,0.764714,1,0,0,8,0
+forest200_01_guard,1,1,0.797894,1,0,0,8,0
+forest320_01_base,1,1,0.770708,1,0,0,8,0
+forest320_01_guard,1,1,0.83642,1,0,0,8,0
+perlin127_01_base,1,1,0.866731,1,0,0,8,0
+perlin127_01_guard,1,1,0.778517,1,0,0,8,0
+perlin211_01_base,1,1,0.787354,1,0,0,8,0
+perlin211_01_guard,1,1,0.815172,1,0,0,8,0

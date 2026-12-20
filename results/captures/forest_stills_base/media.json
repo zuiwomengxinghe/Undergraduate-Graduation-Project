@@ -1,0 +1,10 @@
+{
+  "scene": "forest320",
+  "mode": "base",
+  "stills": {
+    "rviz_forest320_base_03.png": "71d5b35ff81a24160f0505a9d76724a00d568ff34a74cb9e81b329b84b7fea31",
+    "rviz_forest320_base_09.png": "80193cfd7182b553a34671d68a7379c4741548f3f2a1d53aeeab37ded455a413",
+    "rviz_forest320_base_14.png": "c6722d28f3377de14fbf5de0286e02386e8dd52bbb520152c1adf3f80e1f3234",
+    "rviz_forest320_base_19.png": "7fed46590b4788bfcd86b0e8cf3029795d26970adb697a1cd230a7bad9469b8c"
+  }
+}

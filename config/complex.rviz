@@ -1,0 +1,83 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 21; 33; 49
+    Fixed Frame: world
+    Frame Rate: 30
+  Displays:
+    - Class: rviz/Grid
+      Alpha: 0.55
+      Cell Size: 1
+      Color: 92; 118; 145
+      Enabled: true
+      Name: Grid (1 m)
+      Plane: XY
+      Plane Cell Count: 40
+      Value: true
+    - Class: rviz/PointCloud2
+      Alpha: 0.40
+      Enabled: true
+      Color: 139; 175; 209
+      Color Transformer: FlatColor
+      Name: Global cloud
+      Position Transformer: XYZ
+      Selectable: false
+      Size (m): 0.094
+      Style: Points
+      Size (Pixels): 2
+      Topic: /map_generator/global_cloud
+      Value: true
+    - Class: rviz/PointCloud2
+      Alpha: 0.38
+      Enabled: true
+      Color: 133; 209; 239
+      Color Transformer: FlatColor
+      Name: Inflated voxels
+      Position Transformer: XYZ
+      Selectable: false
+      Size (m): 0.05
+      Style: Points
+      Size (Pixels): 2
+      Topic: /grid_map/occupancy_inflate
+      Value: true
+    - Class: rviz/Marker
+      Name: Goal
+      Marker Topic: /ego_planner_node/goal_point
+      Enabled: true
+      Value: true
+    - Class: rviz/Marker
+      Name: Optimized B-spline
+      Marker Topic: /ego_planner_node/optimal_list
+      Enabled: true
+      Value: true
+    - Class: rviz/MarkerArray
+      Name: Flight
+      Marker Topic: /ugp/flight
+      Enabled: true
+      Value: true
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/Select
+    - Class: rviz/FocusCamera
+    - Class: rviz/Measure
+    - Class: rviz/SetGoal
+      Topic: /move_base_simple/goal
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 29.0
+      Focal Point:
+        X: 0.0
+        Y: 0.0
+        Z: 1.1
+      Name: Current View
+      Pitch: 1.21
+      Target Frame: world
+      Yaw: 4.62
+      Value: Orbit (rviz)
+Window Geometry:
+  Height: 900
+  Width: 1600
+  X: 0
+  Y: 0

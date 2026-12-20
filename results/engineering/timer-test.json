@@ -1,0 +1,62 @@
+[
+  {
+    "run": "timer_0_upstream",
+    "variant": "upstream",
+    "clouds": 6,
+    "points_per_cloud": 3,
+    "correct": true,
+    "period": 0.08198143319996234,
+    "exit_after_sigint": -6,
+    "boost_lock_error": true
+  },
+  {
+    "run": "timer_1_local",
+    "variant": "local",
+    "clouds": 6,
+    "points_per_cloud": 3,
+    "correct": true,
+    "period": 0.08198545879999983,
+    "exit_after_sigint": 0,
+    "boost_lock_error": false
+  },
+  {
+    "run": "timer_2_local",
+    "variant": "local",
+    "clouds": 6,
+    "points_per_cloud": 3,
+    "correct": true,
+    "period": 0.08400679860001219,
+    "exit_after_sigint": 0,
+    "boost_lock_error": false
+  },
+  {
+    "run": "timer_3_upstream",
+    "variant": "upstream",
+    "clouds": 6,
+    "points_per_cloud": 3,
+    "correct": true,
+    "period": 0.0819639336000364,
+    "exit_after_sigint": -6,
+    "boost_lock_error": true
+  },
+  {
+    "run": "timer_4_upstream",
+    "variant": "upstream",
+    "clouds": 6,
+    "points_per_cloud": 3,
+    "correct": true,
+    "period": 0.08199614239997573,
+    "exit_after_sigint": -6,
+    "boost_lock_error": true
+  },
+  {
+    "run": "timer_5_local",
+    "variant": "local",
+    "clouds": 6,
+    "points_per_cloud": 3,
+    "correct": true,
+    "period": 0.08402909879996515,
+    "exit_after_sigint": 0,
+    "boost_lock_error": false
+  }
+]

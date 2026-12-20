@@ -1,0 +1,38 @@
+{
+  "start": [
+    -18.3,
+    0.9,
+    1.0
+  ],
+  "goal": [
+    18.0,
+    -1.5,
+    1.0
+  ],
+  "map": "perlin211",
+  "size": [
+    40.0,
+    40.0,
+    3.0
+  ],
+  "points": 575999,
+  "generator": "mockamap",
+  "parameters": {
+    "seed": 211,
+    "update_freq": 0.5,
+    "resolution": 0.1,
+    "x_length": 40,
+    "y_length": 40,
+    "z_length": 3,
+    "type": 1,
+    "complexity": 0.03,
+    "fill": 0.12,
+    "fractal": 1,
+    "attenuation": 0.1
+  },
+  "xyz_f32le_sha256": "4f85d8b7b30aafbafc501078ddc1d5f3233d27fdb587de7ac782a133f3c3cde1",
+  "straight_m": 36.37925232876563,
+  "straight_samples": 3601,
+  "occupied_samples": 134,
+  "occupied_runs": 2
+}

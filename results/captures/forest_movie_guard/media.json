@@ -1,0 +1,14 @@
+{
+  "scene": "forest320",
+  "mode": "guard",
+  "stills": {},
+  "rviz": {
+    "codec_name": "h264",
+    "width": 1600,
+    "height": 900,
+    "avg_frame_rate": "30/1",
+    "duration": "22.766667",
+    "nb_frames": "683"
+  },
+  "source_sha256": "08cfc58f6b147181d9ebd84e5189d502fd6e66db696f52a548298a6a49f7543c"
+}

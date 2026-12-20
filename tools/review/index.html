@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>EGO-Planner · 飞行对照</title>
+  <link rel="stylesheet" href="review.css">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <script src="scene.js" defer></script>
+  <script src="review.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>
+      <svg width="37" height="37" viewBox="0 0 36 36" aria-hidden="true">
+        <path d="M9 9L27 27M9 27L27 9" stroke="currentColor" stroke-width="3"/>
+        <g stroke="currentColor" stroke-width="2" fill="#142633">
+          <circle cx="9" cy="9" r="6"/><circle cx="27" cy="9" r="6"/>
+          <circle cx="9" cy="27" r="6"/><circle cx="27" cy="27" r="6"/>
+        </g>
+        <path d="M18 12L23 21L18 19L13 21Z" fill="currentColor"/>
+      </svg>
+      <span>EGO-Planner</span><em>飞行对照</em>
+    </h1>
+    <nav>
+      <select id="series" aria-label="试验分组"></select>
+      <select id="map" aria-label="仿真地图"></select>
+      <select id="pair" aria-label="配对序号"></select>
+    </nav>
+  </header>
+  <div class="workspace">
+    <section class="viewport" aria-label="三维场景">
+      <div id="stage">
+        <canvas id="cloud"></canvas>
+        <canvas id="ink" role="img" aria-label="原版和改进版的三维轨迹，拖动旋转，滚轮缩放"></canvas>
+        <div class="switches">
+          <div class="tabs" id="views" aria-label="观察视角">
+            <button data-view="overview" aria-pressed="true">总览</button>
+            <button data-view="top" aria-pressed="false">俯视</button>
+            <button data-view="base" aria-pressed="false">跟随原版</button>
+            <button data-view="guard" aria-pressed="false">跟随改进版</button>
+          </div>
+          <button id="reset" title="恢复初始视角" aria-label="恢复初始视角">复位</button>
+        </div>
+        <div id="loading" role="status">正在读取飞行记录…</div>
+        <div id="hint">拖动旋转 · 右键平移 · 滚轮缩放</div>
+      </div>
+      <div class="options">
+        <label><input id="reference" type="checkbox" checked>当前规划段</label>
+        <label><input id="history" type="checkbox" checked>已飞轨迹</label>
+        <label for="height">显示高度</label>
+        <input type="range" id="height" aria-label="显示高度上限" min=".1" max="3" step=".1" value="3">
+        <output id="cap" for="height">3.0 m</output>
+      </div>
+    </section>
+    <aside>
+      <div id="context"><h2 id="sceneName">飞行记录</h2><span id="source"></span></div>
+      <div class="live orange">
+        <div class="name"><b id="label0">原版 EGO-Planner</b><span id="state0">准备</span></div>
+        <div id="live0" class="numbers"></div>
+        <div class="meta" id="detail0"></div>
+      </div>
+      <div class="live mint">
+        <div class="name"><b id="label1">转弯引导</b><span id="state1">准备</span></div>
+        <div id="live1" class="numbers"></div>
+        <div class="meta" id="detail1"></div>
+      </div>
+      <section class="scores">
+        <h3>本对全程结果<span>点数字定位</span></h3>
+        <table>
+          <thead><tr><th>指标</th><th class="orange">原版</th><th class="mint">改进版</th></tr></thead>
+          <tbody id="metrics"></tbody>
+        </table>
+        <p id="result"></p>
+      </section>
+    </aside>
+    <section class="timeline">
+      <div class="transport">
+        <button id="play" aria-label="播放" title="空格播放或暂停" disabled><svg width="22" height="22" viewBox="0 0 24 24"><path id="symbol" d="M6 3L21 12L6 21Z"/></svg></button>
+        <div class="timer"><strong id="now">0.00</strong> / <span id="duration">0.00</span> s</div>
+        <div class="tabs" id="speeds" aria-label="回放倍速">
+          <button data-rate="0.25">0.25×</button><button data-rate="0.5">0.5×</button>
+          <button data-rate="1" aria-pressed="true">1×</button>
+          <button data-rate="2">2×</button><button data-rate="4">4×</button>
+        </div>
+        <select id="events" aria-label="定位至飞行事件" disabled><option>定位至飞行事件</option></select>
+        <div class="readout" title="橙色代表原版，青绿色代表改进版。拖动曲线可以定位。">
+          <select id="quantity" aria-label="时间轴指标">
+            <option value="speed">速率 (m/s)</option>
+            <option value="altitude">飞行高度 (m)</option>
+            <option value="remaining">距终点 (m)</option>
+            <option value="integral">累计积分 (m²/s⁵)</option>
+          </select>
+          <output class="orange" id="value0" aria-label="原版读数" aria-live="off">—</output>
+          <output class="mint" id="value1" aria-label="改进版读数" aria-live="off">—</output>
+        </div>
+      </div>
+      <canvas id="plot" role="slider" tabindex="0" aria-label="回放时间，左右方向键调整" aria-valuemin="0" aria-valuenow="0"></canvas>
+    </section>
+  </div>
+  <footer><span id="status"></span><span>空格播放或暂停 · ← → 步进 0.5 秒 · 双击画面复位</span></footer>
+</main>
+</body>
+</html>

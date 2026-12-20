@@ -1,0 +1,3 @@
+[submodule "external/ego-planner"]
+	path = external/ego-planner
+	url = https://github.com/ZJU-FAST-Lab/ego-planner.git

@@ -1,0 +1,19 @@
+{
+  "scene": "slalom",
+  "mode": "guard",
+  "stills": {
+    "rviz_guard_02.png": "934913570d180064397e028a93c1f86c4e2d660ea43f1188c6bcfffbba745b3b",
+    "rviz_guard_04.png": "7377a9f73bbd21bb174de745625407ca283b12ed677df2a5e62863151fec2ec2",
+    "rviz_guard_06.png": "c68401b2b44f30e4e7e545a5329bf1d7d12536887ea6360a877f51e3a00fe7d7",
+    "rviz_guard_08.png": "0b0ae78b5130e88b7c4bc93f7cde1c405cba0b714fd8be6d34c24c8b0999b92e"
+  },
+  "rviz": {
+    "codec_name": "h264",
+    "width": 1600,
+    "height": 900,
+    "avg_frame_rate": "30/1",
+    "duration": "11.033333",
+    "nb_frames": "331"
+  },
+  "source_sha256": "4008e5cdc98fe3f0d4e88fe05f8b788d62f1ae6a1bcb1d3e2d1f69afac9c39fe"
+}

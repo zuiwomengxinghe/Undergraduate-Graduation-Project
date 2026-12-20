@@ -1,0 +1,148 @@
+{
+  "upstream": "bfda51284c8c1b476043255a8145ef925a3778a5",
+  "families": ["open", "pillar", "gates", "vertical", "forest"],
+  "pilot_seeds_per_family": [101, 120],
+  "test_seeds_per_family": [1001, 1100],
+  "holdout_seeds_per_family": [2001, 2100],
+  "regularization_grid": [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0],
+  "fixed_regularization": 0.01,
+  "protected_padding_m": 0.23,
+  "clearance_bands_m": [0.0, 0.05, 0.1, 0.13, 0.18, 0.23, 0.28, 0.33],
+  "maximum_displacement_m": 0.30,
+  "max_halvings": 5,
+  "repeats_for_timing": 7,
+  "primary_outcome": "mean of paired 100*(1-J_new/J_base) on whole-curve certified, endpoint-valid base outputs, including unchanged results",
+  "secondary_outcomes": ["jerk", "peak_jerk", "time", "length", "min_distance", "peak_speed", "peak_acc", "plan_us", "extra_us"],
+  "endpoint_tolerance_m": 0.20,
+  "sample_step_upper_s": 0.002,
+  "bootstrap": {"unit": "local problem", "statistic": "mean", "draws": 10000, "seed": 20261220},
+  "supplementary_closed_loop_padding_m": 0.43,
+  "replication": {
+    "purpose": "Repeat the complete primary closed-loop series in an independent build with the scoped renderer timer. Keep the original and repeat separate.",
+    "protected_padding_m": 0.23,
+    "order_and_counts": "same as closed_loop",
+    "primary_metric": "mean paired active reference integral reduction",
+    "exploratory_checks": ["thrust direction rate RMS and peak", "sampled thin rotor disks vs solid AABBs"]
+  },
+  "footprint": {
+    "purpose": "Exploratory after sampled wall intersections. Set the same horizontal point-cloud map inflation in both planners to arm length plus propeller radius.",
+    "inflation_m": 0.322,
+    "horizontal_voxels": 4,
+    "vertical_voxels": 1,
+    "guard_padding_m": 0.23,
+    "order_and_counts": "same as closed_loop",
+    "outcomes": ["arrivals", "sampled rotor disk overlap", "minimum spherical envelope gap", "reference integral", "tracking and center clearance"]
+  },
+  "complex_pilot": {
+    "scenes": ["perlin127", "forest320", "forest200", "perlin211"],
+    "repeats_per_scene_and_method": 1,
+    "alternating": false, "guided": false,
+    "timeout_s": 44, "inflation_m": 0.322
+  },
+  "complex_guide": {
+    "scenes": ["perlin181", "forest260", "perlin127", "forest320", "perlin211", "forest200"],
+    "new_maps": ["perlin181", "forest260"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "guided": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "outcomes": ["clean arrival", "paired active reference integral", "elapsed time", "rotor envelope clearance", "tracking RMSE", "thrust direction rate RMS"]
+  },
+  "complex": {
+    "scenes": ["forest360", "perlin305", "forest320", "perlin127", "forest260", "perlin181", "forest200", "perlin211"],
+    "new_maps": ["forest360", "perlin305"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "guided": true, "bend": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "outcomes": ["clean arrival", "paired active reference integral", "elapsed time", "rotor envelope clearance", "tracking RMSE", "thrust direction rate RMS"]
+  },
+  "reverse": {
+    "scenes": ["forest360", "perlin305", "forest320", "perlin127", "forest260", "perlin181", "forest200", "perlin211"],
+    "repeats_per_scene_and_method": 1,
+    "alternating": true, "reverse": true, "map_from_sim_yaw_deg": 180, "guided": true, "bend": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "outcomes": ["clean arrival", "paired active reference integral", "elapsed time", "rotor envelope clearance", "tracking RMSE", "thrust direction rate RMS"]
+  },
+  "terminal": {
+    "scenes": ["perlin305", "perlin181"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "guided": true, "bend": true, "terminal": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "approach_m": [0.5, 3.8], "clearance_m": 0.38,
+    "outcomes": ["clean arrival", "terminal approach use", "time after entering 2 m", "distance after entering 2 m", "elapsed time", "paired active reference integral"]
+  },
+  "adaptive_reverse": {
+    "scenes": ["perlin127", "perlin305"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "reverse": true, "map_from_sim_yaw_deg": 180,
+    "guided": true, "bend": true, "adaptive": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "compare_limits": {"radius": 12, "ratio": 1.45, "excess": 1, "accept_ratio": 0.90},
+    "outcomes": ["clean arrival", "search changes", "elapsed time", "paired active reference integral"]
+  },
+  "adaptive": {
+    "scenes": ["perlin305", "perlin127"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "guided": true, "bend": true, "adaptive": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "compare_limits": {"radius": 12, "ratio": 1.45, "excess": 1, "accept_ratio": 0.90},
+    "outcomes": ["clean arrival", "search changes", "elapsed time", "paired active reference integral"]
+  },
+  "envelope_reverse": {
+    "scenes": ["perlin127", "perlin305"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "reverse": true, "map_from_sim_yaw_deg": 180,
+    "guided": true, "bend": true, "adaptive": true, "envelope_m": [0.442, 0.18],
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "compare_limits": {"radius": 12, "ratio": 1.45, "excess": 1, "accept_ratio": 0.90},
+    "outcomes": ["clean arrival", "rotor disk overlap", "tracking error", "elapsed time", "paired active reference integral"]
+  },
+  "envelope": {
+    "scenes": ["forest360", "perlin305", "forest320", "perlin127", "forest260", "perlin181", "forest200", "perlin211"],
+    "repeats_per_scene_and_method": 2,
+    "alternating": true, "guided": true, "bend": true, "adaptive": true, "envelope_m": [0.442, 0.18],
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "compare_limits": {"radius": 12, "ratio": 1.45, "excess": 1, "accept_ratio": 0.90},
+    "outcomes": ["clean arrival", "rotor disk overlap", "tracking error", "elapsed time", "paired active reference integral"]
+  },
+  "layers_reverse": {
+    "scenes": ["perlin127", "perlin305"],
+    "repeats_per_scene_and_method": 4,
+    "alternating": true, "reverse": true, "map_from_sim_yaw_deg": 180,
+    "guided": true, "bend": true, "adaptive": true, "envelope_m": [0.442, 0.18],
+    "layer_height_m": 0.005, "braking": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "compare_limits": {"radius": 12, "ratio": 1.45, "excess": 1, "accept_ratio": 0.90},
+    "outcomes": ["clean arrival", "rotor disk overlap", "tracking error", "elapsed time", "paired active reference integral"]
+  },
+  "layers": {
+    "scenes": ["forest360", "perlin305", "forest320", "perlin127", "forest260", "perlin181", "forest200", "perlin211"],
+    "repeats_per_scene_and_method": 2,
+    "alternating": true, "guided": true, "bend": true, "adaptive": true, "envelope_m": [0.442, 0.18],
+    "layer_height_m": 0.005, "braking": true,
+    "timeout_s": 58, "inflation_m": 0.322, "guard_padding_m": 0.03,
+    "guide_limits": {"v": 2.0, "a": 3.0, "j": 9.0},
+    "compare_limits": {"radius": 12, "ratio": 1.45, "excess": 1, "accept_ratio": 0.90},
+    "outcomes": ["clean arrival", "rotor disk overlap", "tracking error", "elapsed time", "paired active reference integral"]
+  },
+  "closed_loop": {
+    "scenes": ["slalom", "passage", "rise"],
+    "repeats_per_scene_and_method": 6,
+    "order": "base then guard if (zero-based repeat + scene index) is even, reversed otherwise",
+    "timeout_s": 22,
+    "initial_odom_samples": 50,
+    "initial_error_m": 0.005,
+    "initial_speed_mps": 0.01,
+    "hold_s": 0.5,
+    "goal_radius_m": 0.20,
+    "terminal_speed_mps": 0.15
+  }
+}
